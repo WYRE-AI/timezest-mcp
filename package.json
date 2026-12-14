@@ -56,5 +56,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/WYRE-AI/timezest-mcp.git"
+  },
+  "overrides": {
+    "tar@^7.0.0": "^7.5.24"
   }
 }
