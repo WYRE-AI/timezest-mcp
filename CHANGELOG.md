@@ -66,6 +66,7 @@
 - Pin `typescript` to `^6.0.3`: the dependabot bump to 7.0.2 crashes tsup's dts build step (tsup's bundled rollup-plugin-dts is built against the TS 6.x compiler API).
 
 - Vendor the `node-timezest` client in-repo (`src/vendor/node-timezest/`) and drop the private GitHub Packages dependency `@wyre-technology/node-timezest`. Cross-repo GitHub Packages access via the release App token was failing with `403 Forbidden`, breaking `npm ci` in CI and blocking every release/deploy. The client source (with zero runtime dependencies) is now bundled at build time, so `npm ci` and the release pipeline no longer require private-registry access. The Dockerfile's GitHub Packages `.npmrc`/`NODE_AUTH_TOKEN` setup is removed as it is no longer needed.
+- Release images are now signed with cosign keyless signing (Sigstore, GitHub OIDC), by digest. The release workflow pin moves to `WYRE-AI/reusable-workflows@4c8ca03`, and the caller grants `actions: read` where it was missing. See "Verifying the image" in the README.
 
 ### Fixed
 
