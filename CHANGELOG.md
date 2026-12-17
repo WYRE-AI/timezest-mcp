@@ -48,7 +48,11 @@
 * add /health liveness route (fixes ACA probe 404 crash-loop) ([#30](https://github.com/wyre-technology/timezest-mcp/issues/30)) ([6674500](https://github.com/wyre-technology/timezest-mcp/commit/6674500462d47f5699f23672db08b3b1892f627b))
 * vendor node-timezest SDK in-repo to drop private registry dependency ([#31](https://github.com/wyre-technology/timezest-mcp/issues/31)) ([6687593](https://github.com/wyre-technology/timezest-mcp/commit/6687593d011d40d0aa140cb2bb6a2533450cf5ee))
 
-## Unreleased
+## [Unreleased]
+
+### Security
+
+- Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
 
 ### Added
 
